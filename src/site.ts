@@ -15,7 +15,7 @@ export const SITE = {
   url: "https://glotkids.imtiyaz.io",
   ages: "4–8",
   /** the date the legal texts took effect, ISO "YYYY-MM-DD" */
-  legalUpdated: "2026-11-27",
+  legalUpdated: "2026-11-30",
   /** one address for everything (user, 2026-11-23) */
   email: "support@imtiyaz.io",
   /** who publishes the app, as imtiyaz.io and the Apple developer account name it (2026-11-27) */
