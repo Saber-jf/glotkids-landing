@@ -13,7 +13,7 @@ export type L = { en: string; tr: string };
 export const SITE = {
   name: "GlotKids",
   url: "https://glotkids.imtiyaz.io",
-  ages: "4–8",
+  ages: "2–8",
   /** the date the legal texts took effect, ISO "YYYY-MM-DD" */
   legalUpdated: "2026-11-30",
   /** one address for everything (user, 2026-11-23) */

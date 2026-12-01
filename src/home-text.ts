@@ -3,9 +3,9 @@ import type { L } from "./site";
 const l = (en: string, tr: string): L => ({ en, tr });
 
 export const H = {
-  desc: l("English words for Turkish-speaking children aged 4–8, played with Lili and Kuki. No reading needed. No ads.",
-          "4–8 yaş çocuklar için Lili ve Kuki'yle oynayarak İngilizce kelimelerle tanışma. Okuma bilmek gerekmez; reklam yok."),
-  eyebrow: l("Ages 4–8 · iOS and Android", "4–8 yaş · iOS ve Android"),
+  desc: l("English words for Turkish-speaking children aged 2–8, played with Lili and Kuki. No reading needed. No ads.",
+          "2–8 yaş çocuklar için Lili ve Kuki'yle oynayarak İngilizce kelimelerle tanışma. Okuma bilmek gerekmez; reklam yok."),
+  eyebrow: l("Ages 2–8 · iOS and Android", "2–8 yaş · iOS ve Android"),
   h1a: l("", "Okumayı bilmeden "), h1em: l("English", "İngilizceyle"), h1b: l(" words before they can read, played with Lili and Kuki", " tanışma: Lili ve Kuki'yle oynayarak"),
   lead: l("Everything in GlotKids is spoken. Teacher Elif says the word, Kuki repeats it, and the child taps, drags and finds. No points, no lives: just play and words.",
           "GlotKids'te her şey sesle anlatılır. Elif Öğretmen kelimeyi söyler, Kuki tekrarlar, çocuk dokunur, sürükler, bulur. Puan ve can yok; oyun ve kelimeler var."),

@@ -7,7 +7,7 @@ interface Props { title: string; description: string; lang: Lang; page: Page | "
 const { title, description, lang, page } = Astro.props;
 const t = UI[lang];
 const full = title === SITE.name
-  ? (lang === "en" ? `${SITE.name} — English words through play, for ages 4–8` : `${SITE.name} — çocuklar için oyunla İngilizce`)
+  ? (lang === "en" ? `${SITE.name} — English words through play, for ages 2–8` : `${SITE.name} — çocuklar için oyunla İngilizce`)
   : `${title} · ${SITE.name}`;
 const year = 2026;
 const base = SITE.url ?? "https://taslak.invalid";
